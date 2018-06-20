@@ -26,6 +26,7 @@ git add --all
 
 ### -u --update
 既にgit内にあるファイルのみで，変更があった場合のみaddする．  
+とても使う  
 git add -u  
 git add --update  
 
